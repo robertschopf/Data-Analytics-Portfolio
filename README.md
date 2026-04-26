@@ -8,9 +8,19 @@ Whether working independently or in teams, I focus on impactful analyses and dat
 
 ## 👨🏻‍💻 About me
 
-🎓 Trained as a data analyst, bridging my background in operations and sports management with a passion for data-driven solutions. I combine my operational experience with hands-on expertise in data cleaning, transformation, and visualization to solve real-world problems. 
+> **Bridging the Gap between Executive Strategy & Technical Data Insights**
 
-I'm always interested in collaborating on new projects and expanding my skillset.  My personal projects focus on pattern recognition and dashboard creation, empowering others to use data more effectively. I thrive on challenges and enjoy sharing insights that contribute to better business decisions.
+🎓 With over a decade of experience in high-level operational management and a background in Sports Management, I specialize in transforming raw data into strategic business assets. Having managed multi-million euro budgets (€10M+), I understand that data is only as valuable as the decisions it enables. 
+
+My transition into Data Analytics was driven by a commitment to operational excellence. I don't just "clean data"; I identify cost-saving opportunities, optimize ROIs, and build the technical infrastructure (SQL, Python, Tableau) needed to scale business success.
+
+### 🚀 What I bring to the table:
+
+* **Strategic Perspective:** 10+ years of leadership, ensuring data aligns with fiscal and organizational goals.
+* **Technical Proficiency:** Expert in building automated reporting pipelines (SQL, Python) and predictive models.
+* **Data Storytelling:** Translating "Data-Speak" into actionable insights for C-level stakeholders using Tableau.
+
+I thrive in complex, multicultural environments and am passionate about using pattern recognition to solve real-world business challenges. Let's build something data-driven together!
 
 ---
 
