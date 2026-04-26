@@ -104,7 +104,7 @@ Python with libarys like Pandas, NumPy, Matplotlib, Seaborn
 
 ---
 
-### 🏎️ [**3. Vehicle Classification based on Silhouette Features (Supervised Learning with Python)**]()
+### 🏎️ [**3. Vehicle Classification based on Silhouette Features (Supervised Learning with Python)**](https://github.com/robertschopf/supervised-machine-learning-project)
 
 **Goal:**
 Development of a classification model to distinguish between three different vehicle types (bus, van, car) based on their silhouette features for the "Prospect Auto" car repair shop chain.
