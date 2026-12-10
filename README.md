@@ -95,7 +95,7 @@ Develop and compare classification models that distinguish between three vehicle
 
 ---
 
-### 4. Vehicle Segmentation and Clustering (Unsupervised Learning)
+### 4. [4. Vehicle Segmentation and Clustering (Unsupervised Learning)](https://github.com/robertschopf/unsupervised-machine-learning-project)
 
 **Goal**
 Test whether the same vehicle silhouette dataset can be grouped into meaningful clusters without using class labels, and compare unsupervised clustering performance against the supervised classification baseline.
